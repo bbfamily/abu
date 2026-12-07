@@ -403,3 +403,6 @@ abu支持股票、期货、数字货币等多种金融投资品的行情和交�
 
 ### License
 [GPL](./LICENSE)
+## Related MCP resources
+
+- [DeFiLlama TVL and Stablecoins MCP](https://mcpstamp.com/free-servers/defillama-tvl-stablecoins-mcp/) exposes zero-key protocol TVL, chain liquidity, and stablecoin supply metrics for MCP quantitative research workflows.
